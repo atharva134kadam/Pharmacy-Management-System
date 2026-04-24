@@ -1,0 +1,3 @@
+Main-Class: PharmacyApp
+Class-Path: mongodb-driver-sync-4.11.1.jar mongodb-driver-core-4.11.1.jar bson-4.11.1.jar
+
